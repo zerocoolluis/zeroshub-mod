@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "zeroshub",
+  "version": "${version}",
+  "name": "Zeros Hub",
+  "description": "Glas-Hub auf Taste J mit Nachrichten, Rechner, Koordinaten, Sky-Studio, Totem-Editor und mehr.",
+  "authors": [
+    "Zero"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.zero.zeroshub.ZerosHubClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.2",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
